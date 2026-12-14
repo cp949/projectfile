@@ -94,7 +94,7 @@ const MAX_ENTRY_NAME_BYTES =
  * 읽기 전에 받는 입력 크기 상한. 한도 안의 항목을 인코딩한 파일은 이 크기를 넘지 않는다.
  * - 데이터: 파일 내용 합계(`maxUncompressedBytes`)와 manifest 상한이다.
  * - deflate 여유: 항목마다 10바이트, 데이터 7,000바이트마다 5바이트다.
- *   fflate 0.8.3이 항목마다 잡는 출력 버퍼 `n + 5 * (1 + ceil(n / 7000))`에서 나온다.
+ *   `fflate`가 항목마다 잡는 출력 버퍼 `n + 5 * (1 + ceil(n / 7000))`에서 나온다.
  * - 항목마다 지역 헤더 30바이트, 중앙 디렉터리 46바이트, 이름 두 번이다.
  * - 항목 수는 `maxFiles` + `maxFolders` + 2(`manifest.json`, `files/` 폴더 항목)다.
  * - 헤더와 ZIP 끝 레코드 22바이트를 더한다. 헤더는 최대 길이(`MAX_HEADER_BYTES`)로 잡는다.

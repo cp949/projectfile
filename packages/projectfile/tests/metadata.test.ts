@@ -42,7 +42,7 @@ describe("프로젝트 파일: 메타데이터와 manifest 본문만 scramble", 
 
   it("manifest 본문이 stored 블록이어도 파일 이름이 평문으로 보이지 않는다", async () => {
     // 무작위 한글 음절 30자 이름이다. 항목이 하나뿐인 짧은 manifest는 deflate가 stored 블록을 고른다.
-    // fflate 0.8.3 기준이다. 버전을 올려 아래 전제 단언이 깨지면 stored 블록이 되는 이름을 다시 고른다.
+    // fflate 업데이트 후 아래 전제 단언이 깨지면 stored 블록이 되는 이름을 다시 고른다.
     const name =
       "뙴뀤훙갋벮뭓떼튣꿃끐퉪퍐붳뾳꺱쫷꿂뾒꼜읎챿왿뻞틳꼂뚌뱹슃챟쨖.js";
     const project: Project = {
