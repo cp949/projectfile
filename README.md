@@ -42,6 +42,10 @@ pnpm --filter @cp949/projectfile measure:ceiling
 pnpm --filter @cp949/projectfile measure:sections
 ```
 
+`./clean.sh --dry-run`은 저장소 루트와 각 워크스페이스에서 정리할 경로를 표시한다.
+`./clean.sh`는 `node_modules`, 빌드 결과, 테스트 결과, 캐시를 삭제한다.
+삭제 후 개발 명령을 실행하려면 `pnpm install`을 다시 실행한다.
+
 `test:coverage`는 `src`의 커버리지를 터미널과 `packages/projectfile/coverage/`(HTML)에 낸다. `verify`에는 들어가지 않는다.
 
 `check-types`는 `tsc` 두 번에 이어 `packages/projectfile/scripts/check-readme.mjs`를 실행한다. 패키지 README의 `ts` 코드 블록을 타입 검사한다. 범위는 [docs/agents/extra-checks.md](docs/agents/extra-checks.md)의 "README 예제 검사"에 있다.
